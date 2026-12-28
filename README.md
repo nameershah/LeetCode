@@ -35,6 +35,7 @@ LeetCode/
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/nameershah/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nameershah/LeetCode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0238-product-of-array-except-self](https://github.com/nameershah/LeetCode/tree/master/0238-product-of-array-except-self) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -74,4 +75,8 @@ LeetCode/
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/nameershah/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/nameershah/LeetCode/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
